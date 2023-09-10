@@ -7,7 +7,7 @@ Welcome to the tour-test-github wiki!
 [L'Étape-à-Lac-Malbaie](https://raw.githubusercontent.com/velo-aventure/tour-test-github/main/2022-08-24_908202962_20220824-L'%C3%89tape-%C3%A0-Lac-Malbaie.gpx)
 
 
-[tour autour du parc des hautes-gorges à partir de l'Étape](https%3A%2F%2Fgpx.studio%2F%3Fstate%3D%7B%22urls%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2Fvelo-aventure%2Ftour-test-github%2Fmain%2F2022-08-24_908202962_20220824-L%2527%25C3%2589tape-%25C3%25A0-Lac-Malbaie.gpx%22%5D%7D%26distance)
+[tour autour du parc des hautes-gorges à partir de l'Étape](https://gpx.studio/?state%3D%7B%22urls%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2Fvelo-aventure%2Ftour-test-github%2Fmain%2F2022-08-24_908202962_20220824-L%2527%25C3%2589tape-%25C3%25A0-Lac-Malbaie.gpx%22%5D%7D&distance)
 
 Yé
 
